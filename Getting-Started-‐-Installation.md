@@ -23,7 +23,7 @@ You can customize the container name, vhost, and host ports as needed.
 
 The `--rm` flag ensures the container is removed upon stopping. To retain the container, simply omit this flag.
 
-The dashboard will be available at <https://localhost:1618>. Once you access the dashboard, you’ll be able to create your first account directly from the browser.
+The dashboard will be available at <https://localhost:1618>. Once you access the dashboard, you’ll be able to create your first account directly from the browser:
 
 ![setup-wizard](https://github.com/user-attachments/assets/dd7c9104-0fb7-46ac-874e-8d908e92402f)
 
