@@ -23,22 +23,23 @@ You can customize the container name, vhost, and host ports as needed.
 
 The `--rm` flag ensures the container is removed upon stopping. To retain the container, simply omit this flag.
 
-Once you've deployed the container, it's recommended to create an account with the shell:
+The dashboard will be available at <https://localhost:1618>. Once you access the dashboard, you’ll be able to create your first account directly from the browser.
 
-```bash
-docker exec -it myapp-container /bin/bash
-os account create -u admin -p admin
-```
+![setup-wizard](https://github.com/user-attachments/assets/dd7c9104-0fb7-46ac-874e-8d908e92402f)
 
 Then you’re free to deploy applications, services, and more. For example, to deploy WordPress:
 
-```bash
-os mktplace install -s wp -n myapp.net \
-    -f 'adminUsername:admin' \
-    -f 'adminPassword:abc123' \
-    -f 'adminMailAddress:user@myapp.net'
-```
+- via CLI:
 
-The dashboard will be available at <https://localhost:1618>.
+  ```bash
+  os mktplace install -s wp -n myapp.net \
+      -f 'adminUsername:admin' \
+      -f 'adminPassword:abc123' \
+      -f 'adminMailAddress:user@myapp.net'
+  ```
+
+- via dashboard:
+
+  ![install-wp-marketplace](https://github.com/user-attachments/assets/2dd1263d-3092-48b2-a16b-267f33134bd9)
 
 Note that you may encounter an SSL warning due to the self-signed certificate, which you can ignore or replace with your own certificate later.
