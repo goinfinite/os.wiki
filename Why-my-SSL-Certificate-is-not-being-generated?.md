@@ -85,9 +85,9 @@ certbot certonly --webroot --webroot-path /app/html --agree-tos --register-unsaf
 
 If the command fails, it will tell you what went wrong, similar to the logs we saw before.
 
-If the command succeeds, you can find the SSL certificate at `/etc/letsencrypt/live/myapp.net/`.
+If the command succeeds, you can find the SSL certificate at `/etc/letsencrypt/live/myapp.net/`:
 
-As this was a manual process, you will need to import the files to Infinite OS manually.
+- `fullchain.pem` is the certificate with it's CA Bundle
+- `privkey.pem` is the private key
 
-`fullchain.pem` is the certificate with it's CA Bundle
-`privkey.pem` is the private key.
+As this was a manual process, don't forget to import the files to Infinite OS manually.
