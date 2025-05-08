@@ -82,7 +82,7 @@ Controls how fast a single connection can transfer data and when throttling is a
 ## ⚙️ Technical Summary of NGINX Directives
 
 > [!NOTE]
-> Nerd alert: Those are the NGINX directives used under the hood, for those who find this curious.
+> Nerd alert: Those are the NGINX directives used under the hood, for those eager to feed the curiosity.
 
 | NGINX Directive       | Purpose                                                           |
 |-----------------------|-------------------------------------------------------------------|
