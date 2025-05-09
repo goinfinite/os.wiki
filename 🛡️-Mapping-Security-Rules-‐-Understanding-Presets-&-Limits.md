@@ -67,6 +67,21 @@ Controls how fast a single connection can transfer data and when throttling is a
 
   ![bandwidth](https://github.com/user-attachments/assets/9f45cf60-bcee-408e-955c-26bba7662f25)
 
+### 📶 Bandwidth Usage Examples
+
+This table shows how bandwidth limits can add up based on the number of connections per IP, helping you understand the real-world impact of each preset — especially when considering server uplink capacity (e.g., 1 Gbps ≈ 125 MiB/s):
+
+| **Preset**    | **Bandwidth Limit / Conn** | **Max Conns / IP** | **Max Bandwidth / IP** | **% of 1 Gbps Link (125 MiB/s)** |
+|---------------|-----------------------------|----------------------|--------------------------|----------------------------------|
+| **breezy**      | `32 MiB/s`                  | 16                   | `512 MiB/s`              | 409% (exceeds 1 Gbps)            |
+| **permissive**  | `16 MiB/s`                  | 12                   | `192 MiB/s`              | 154% (exceeds 1 Gbps)            |
+| **reasonable**  | `8 MiB/s`                   | 8                    | `64 MiB/s`               | 51%                              |
+| **vigilant**    | `4 MiB/s`                   | 6                    | `24 MiB/s`               | 19%                              |
+| **ironclad**    | `2 MiB/s`                   | 4                    | `8 MiB/s`                | 6%                               |
+
+> [!WARNING]
+> These limits apply *per IP*. If multiple users/IPs are active simultaneously, total server bandwidth usage can multiply quickly.
+
 ## 💡 Choosing the Right Preset
 
 | Use Case                          | Recommended Preset |
