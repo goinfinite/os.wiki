@@ -67,7 +67,7 @@ Controls how fast a single connection can transfer data and when throttling is a
 
   ![bandwidth](https://github.com/user-attachments/assets/9f45cf60-bcee-408e-955c-26bba7662f25)
 
-### 📶 Bandwidth Usage Examples
+### Bandwidth Usage Examples
 
 This table shows how bandwidth limits can add up based on the number of connections per IP, helping you understand the real-world impact of each preset — especially when considering server uplink capacity (e.g., 1 Gbps ≈ 125 MiB/s):
 
